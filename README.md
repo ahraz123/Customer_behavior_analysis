@@ -1,6 +1,6 @@
 # Customer Shopping Behavior Analysis
 
-**An end-to-end data analytics project using Python, PostgreSQL, and Power BI**
+An end-to-end data analytics project using Python, PostgreSQL, and Power BI
 
 ## 1. Project Overview
 
@@ -10,15 +10,15 @@ The workflow covers data preparation and exploratory data analysis in Python, da
 
 ## 2. Dataset
 
-The dataset contains **3,900 rows and 18 columns**.
+The dataset contains 3,900 rows and 18 columns.
 
 ### Key data areas
 
-- **Customer demographics:** age, gender, location, and subscription status.
-- **Purchase details:** item purchased, category, purchase amount, season, size, and color.
-- **Shopping behavior:** discount applied, promo code used, previous purchases, purchase frequency, review rating, and shipping type.
+- Customer demographics: age, gender, location, and subscription status.
+- Purchase details: item purchased, category, purchase amount, season, size, and color.
+- Shopping behavior discount applied, promo code used, previous purchases, purchase frequency, review rating, and shipping type.
 
-**Data quality note:** The original dataset contained 37 missing values in the `Review Rating` column. These were imputed using the median review rating for the corresponding product category.
+Data quality note: The original dataset contained 37 missing values in the `Review Rating` column. These were imputed using the median review rating for the corresponding product category.
 
 > The project report does not specify the original dataset source or filename. Add those details here if you want to document them.
 
@@ -62,16 +62,16 @@ The Python report also uses `df.info()` and `.describe()` for initial inspection
 
 The SQL analysis addressed the following questions:
 
-1. **Revenue by gender:** Compared total revenue from male and female customers.
-2. **High-spending discount users:** Identified customers who used discounts but spent above the average purchase amount.
-3. **Top five products by rating:** Ranked products by average review rating.
-4. **Shipping type comparison:** Compared average purchase amounts for Standard and Express shipping.
-5. **Subscribers vs. non-subscribers:** Compared customer counts, average spend, and total revenue by subscription status.
-6. **Discount-dependent products:** Identified five products with the highest percentage of discounted purchases.
-7. **Customer segmentation:** Classified customers as New, Returning, or Loyal based on purchase history.
-8. **Top products by category:** Listed the top three purchased products within each category.
-9. **Repeat buyers and subscriptions:** Examined subscription status among customers with more than five purchases.
-10. **Revenue by age group:** Calculated revenue contribution across age groups.
+1. Revenue by gender: Compared total revenue from male and female customers.
+2. High-spending discount users: Identified customers who used discounts but spent above the average purchase amount.
+3. Top five products by rating: Ranked products by average review rating.
+4. Shipping type comparison: Compared average purchase amounts for Standard and Express shipping.
+5. Subscribers vs. non-subscribers: Compared customer counts, average spend, and total revenue by subscription status.
+6. Discount-dependent products: Identified five products with the highest percentage of discounted purchases.
+7. Customer segmentation: Classified customers as New, Returning, or Loyal based on purchase history.
+8. Top products by category: Listed the top three purchased products within each category.
+9. Repeat buyers and subscriptions: Examined subscription status among customers with more than five purchases.
+10. Revenue by age group: Calculated revenue contribution across age groups.
 
 ## 5. Key Results
 
@@ -160,7 +160,7 @@ The dashboard includes:
 - Revenue and sales by age group.
 - Filters for subscription status, gender, category, and shipping type.
 
-**Dashboard preview**
+Dashboard preview
 
 Add or replace the image below with the dashboard screenshot from your project repository:
 
@@ -170,11 +170,11 @@ Add or replace the image below with the dashboard screenshot from your project r
 
 The project report proposes the following actions based on the analysis:
 
-1. **Boost subscriptions:** Promote exclusive benefits to encourage more customers to subscribe.
-2. **Build customer loyalty:** Reward repeat buyers and encourage movement into the Loyal segment.
-3. **Review discount policy:** Balance the sales benefits of discounts with the need to control margins.
-4. **Improve product positioning:** Highlight highly rated and best-selling products in marketing campaigns.
-5. **Use targeted marketing:** Focus campaigns on higher-revenue age groups and customers using Express shipping.
+1. Boost subscriptions: Promote exclusive benefits to encourage more customers to subscribe.
+2. Build customer loyalty: Reward repeat buyers and encourage movement into the Loyal segment.
+3. Review discount policy: Balance the sales benefits of discounts with the need to control margins.
+4. Improve product positioning: Highlight highly rated and best-selling products in marketing campaigns.
+5. Use targeted marketing: Focus campaigns on higher-revenue age groups and customers using Express shipping.
 
 ## 8. Repository Structure
 
@@ -266,8 +266,7 @@ The analysis highlights differences in revenue by gender, customer subscription 
 
 ## 12. Author
 
-**[Your Name]**
+[Mohammad Ahraz Malik]
 
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email Address]
+- LinkedIn: [https://www.linkedin.com/in/mohammad-ahraz/]
+- Email: [malikahraz@gmail.com]
